@@ -128,7 +128,8 @@ public class AuthenticationServiceImpl implements AuthenticationService {
                 .toAddress(employee.getEmail())
                 .build();
 
-        emailService.sendEmail(mailObject);
+        System.out.println("QUICK CODE TEST PURPOSE: " + code);
+       // emailService.sendEmail(mailObject);
 
         return jwtService.generate2FAToken(twoFactorCode);
     }
