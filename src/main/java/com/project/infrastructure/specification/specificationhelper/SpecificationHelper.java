@@ -78,7 +78,7 @@ public final class SpecificationHelper {
     public static <T, V> Specification<T> equal(final V value, final String... fields) {
 
         return ((root, query, cb) -> {
-            Path<T> path = (Path<T>) getPath(root, fields);
+            Path<V> path = (Path<V>) getPath(root, fields);
 
             return buildEqualPredicate(path, cb, value);
         });
